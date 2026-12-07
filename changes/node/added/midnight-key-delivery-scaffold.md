@@ -6,5 +6,5 @@ scheduler (encrypt-before-upload, budgeted cover), locator stubs
 (single/bulletin + re-request + full-key disclaimer gate), provider API, and
 mock/dev e2e. No mainnet spend.
 
-PR: TBD
+PR: https://github.com/rizzman/midnight-node/pull/1
 Issue:
