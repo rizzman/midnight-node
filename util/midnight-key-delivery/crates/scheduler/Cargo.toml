@@ -1,0 +1,16 @@
+[package]
+name = "key-delivery-scheduler"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Client-side scheduler: encrypt-before-upload, delays, budgeted cover"
+
+[dependencies]
+anyhow.workspace = true
+key-delivery-core.workspace = true
+rand.workspace = true
+serde.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+zeroize.workspace = true
